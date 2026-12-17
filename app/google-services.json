@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1053380125250",
+    "project_id": "kotlinfirebase-b5f91",
+    "storage_bucket": "kotlinfirebase-b5f91.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1053380125250:android:595455833623ea241b03db",
+        "android_client_info": {
+          "package_name": "com.umy.questfirebase_0231"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvRq5WJ-yQYeczN0etB68nCtme1ISKw1E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
